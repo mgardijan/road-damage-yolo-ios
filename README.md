@@ -3,7 +3,7 @@
 
 **Master's Thesis Project (2026)**  
 Faculty of Electrical Engineering, Mechanical Engineering and Naval Architecture (FESB), University of Split, Croatia  
-In collaboration with Escuela Técnica Superior de Ingeniería (ETSI), University of Seville, Spain.
+in collaboration with Escuela Técnica Superior de Ingeniería (ETSI), University of Seville, Spain.
 
 A mobile prototype that uses a smartphone mounted on a bicycle to detect surface defects and faded pavement markings, recognize physical impacts, and map the condition of cycling infrastructure.
 
