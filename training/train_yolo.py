@@ -12,8 +12,6 @@ model.train(
     imgsz=640,
     device=0,
     optimizer="auto",
-
-
     close_mosaic=10,
     hsv_h=0.015,
     hsv_s=0.7,
