@@ -26,7 +26,7 @@ Detected events are associated with GPS positions, spatially grouped, and displa
 | Overall **mAP@50–95** (held-out test set) | **0.708** |
 | `defect` AP@50 | 0.813 |
 | `faded_marking` AP@50 | 0.965 |
-| iOS inference performance | **45–60 FPS** (Iphone 17) |
+| iOS inference performance | **45–60 FPS** (iPhone 17) |
 
 The test set was collected separately and reserved for final evaluation; it was not used to tune or select the model.
 
